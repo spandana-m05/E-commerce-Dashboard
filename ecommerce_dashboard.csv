@@ -1,0 +1,58 @@
+Order_ID,Order_Date,Customer_Name,State,Category,Sub_Category,Product_Name,Sales,Quantity,Profit,Payment_Mode
+1001,2025-01-02,Rahul Sharma,Karnataka,Electronics,Mobile,Samsung Galaxy M14,18999,1,2500,UPI
+1002,2025-01-03,Priya Reddy,Telangana,Fashion,Clothing,Men T-Shirt,799,2,200,Credit Card
+1003,2025-01-04,Amit Verma,Maharashtra,Home & Kitchen,Furniture,Office Chair,4599,1,700,Cash on Delivery
+1004,2025-01-05,Sneha Patil,Karnataka,Electronics,Laptop,Dell Inspiron 15,58999,1,5500,Debit Card
+1005,2025-01-06,Arjun Nair,Kerala,Beauty,Cosmetics,Lakme Face Cream,499,3,120,UPI
+1006,2025-01-07,Neha Singh,Delhi,Electronics,Accessories,Boat Headphones,1499,2,300,UPI
+1007,2025-01-08,Kiran Kumar,Tamil Nadu,Fashion,Shoes,Nike Running Shoes,3499,1,650,Credit Card
+1008,2025-01-09,Meera Joshi,Gujarat,Groceries,Snacks,Bingo Chips Pack,299,5,60,Cash on Delivery
+1009,2025-01-10,Rohit Das,West Bengal,Electronics,Tablet,Redmi Pad,15999,1,1800,Debit Card
+1010,2025-01-11,Pooja Shetty,Karnataka,Home & Kitchen,Appliances,Mixer Grinder,2999,1,500,UPI
+1011,2025-01-12,Vikram Rao,Andhra Pradesh,Electronics,Mobile,iPhone 14,69999,1,9000,Credit Card
+1012,2025-01-13,Ananya Roy,Delhi,Fashion,Bags,Wildcraft Backpack,1299,2,250,UPI
+1013,2025-01-14,Harish Gowda,Karnataka,Electronics,Accessories,Wireless Mouse,799,3,180,Debit Card
+1014,2025-01-15,Divya Menon,Kerala,Beauty,Perfume,Body Spray,999,2,200,Credit Card
+1015,2025-01-16,Suraj Patil,Maharashtra,Groceries,Beverages,Coffee Powder,699,4,140,Cash on Delivery
+1016,2025-01-17,Keerthi S,Tamil Nadu,Home & Kitchen,Furniture,Wooden Table,7999,1,1200,Debit Card
+1017,2025-01-18,Nikhil Jain,Rajasthan,Electronics,Laptop,HP Pavilion,64999,1,6200,UPI
+1021,2025-01-22,Rakesh Bhat,Karnataka,Electronics,Mobile,OnePlus Nord CE4,24999,1,3200,UPI
+1022,2025-01-23,Shreya Iyer,Tamil Nadu,Fashion,Clothing,Women Kurti,1199,2,250,Credit Card
+1023,2025-01-24,Manoj Gupta,Delhi,Home & Kitchen,Appliances,Air Fryer,5499,1,900,Debit Card
+1024,2025-01-25,Kavya Nair,Kerala,Beauty,Makeup,Maybelline Lipstick,699,3,180,UPI
+1025,2025-01-26,Ashwin Rao,Karnataka,Electronics,Laptop,Lenovo IdeaPad,52999,1,4800,Credit Card
+1026,2025-01-27,Deepika Sharma,Maharashtra,Groceries,Fruits,Apple Box,899,2,120,Cash on Delivery
+1027,2025-01-28,Rohan Mehta,Gujarat,Fashion,Shoes,Adidas Sneakers,4599,1,750,UPI
+1028,2025-01-29,Sana Khan,Telangana,Electronics,Accessories,Bluetooth Speaker,2299,2,400,Debit Card
+1029,2025-01-30,Vivek Singh,Uttar Pradesh,Home & Kitchen,Furniture,Study Desk,6999,1,1000,Credit Card
+1030,2025-01-31,Nisha Patel,Gujarat,Beauty,Hair Care,Shampoo Combo,799,3,150,UPI
+1031,2025-02-01,Akash Verma,Delhi,Electronics,Tablet,Samsung Galaxy Tab,28999,1,3500,Credit Card
+1032,2025-02-02,Preethi S,Karnataka,Fashion,Bags,Handbag,2499,1,450,Debit Card
+1033,2025-02-03,Varun Reddy,Andhra Pradesh,Electronics,TV,Sony Bravia 43,45999,1,5200,UPI
+1034,2025-02-04,Ritu Agarwal,Rajasthan,Groceries,Beverages,Green Tea Pack,499,4,90,Cash on Delivery
+1035,2025-02-05,Sachin Patil,Maharashtra,Home & Kitchen,Appliances,Vacuum Cleaner,7999,1,1300,Credit Card
+1036,2025-02-06,Aparna Das,West Bengal,Beauty,Skincare,Face Wash,299,5,70,UPI
+1037,2025-02-07,Karthik M,Tamil Nadu,Electronics,Mobile,Realme Narzo 70,17999,1,2100,Debit Card
+1038,2025-02-08,Simran Kaur,Punjab,Fashion,Jewellery,Gold Plated Chain,2999,1,500,Credit Card
+1039,2025-02-09,Hemant Jain,Rajasthan,Electronics,Accessories,Keyboard Combo,1499,2,250,UPI
+1040,2025-02-10,Farah Ali,Delhi,Beauty,Perfume,Fogg Perfume,899,2,160,Debit Card
+1041,2025-02-11,Prakash Gowda,Karnataka,Groceries,Snacks,Kurkure Pack,199,6,50,Cash on Delivery
+1042,2025-02-12,Shruti Rao,Karnataka,Home & Kitchen,Furniture,Sofa Set,25999,1,4200,Credit Card
+1043,2025-02-13,Naveen Kumar,Telangana,Electronics,Laptop,Asus VivoBook,48999,1,4700,UPI
+1044,2025-02-14,Megha Sinha,Bihar,Fashion,Clothing,Saree,3499,1,600,Debit Card
+1045,2025-02-15,Imran Shaikh,Maharashtra,Electronics,Accessories,Smart Watch,3999,1,700,Credit Card
+1046,2025-02-16,Anjali Menon,Kerala,Beauty,Cosmetics,Eyeliner Set,599,2,120,UPI
+1047,2025-02-17,Rajesh Naidu,Andhra Pradesh,Home & Kitchen,Appliances,Microwave Oven,11999,1,1800,Debit Card
+1048,2025-02-18,Pallavi Joshi,Gujarat,Groceries,Dairy,Cheese Pack,699,3,100,Cash on Delivery
+1049,2025-02-19,Arvind Sharma,Haryana,Electronics,Mobile,Vivo V30,27999,1,3300,Credit Card
+1050,2025-02-20,Suhana Begum,Karnataka,Fashion,Shoes,Puma Casual Shoes,3299,1,550,UPI
+1051,2025-02-21,Tejas Kulkarni,Maharashtra,Electronics,TV,LG Smart TV,54999,1,6500,Debit Card
+1052,2025-02-22,Rupal Shah,Gujarat,Beauty,Hair Care,Hair Oil Combo,499,4,90,Credit Card
+1053,2025-02-23,Vinay Kumar,Karnataka,Home & Kitchen,Furniture,Bookshelf,4999,1,850,UPI
+1054,2025-02-24,Aditi Roy,West Bengal,Fashion,Bags,Travel Backpack,2199,1,350,Debit Card
+1055,2025-02-25,Kishore Reddy,Telangana,Electronics,Accessories,USB Hub,899,3,140,Credit Card
+1056,2025-02-26,Monika Arora,Delhi,Beauty,Skincare,Sunscreen Lotion,699,2,130,UPI
+1057,2025-02-27,Dhanush S,Tamil Nadu,Electronics,Laptop,Acer Aspire 7,61999,1,5800,Debit Card
+1058,2025-02-28,Sonal Jain,Rajasthan,Groceries,Beverages,Juice Pack,399,5,80,Cash on Delivery
+1059,2025-03-01,Ravi Teja,Andhra Pradesh,Electronics,Mobile,IQOO Neo 9,35999,1,4200,Credit Card
+1060,2025-03-02,Khushi Kapoor,Delhi,Fashion,Jewellery,Pearl Necklace,1899,1,320,UPI
